@@ -278,6 +278,7 @@ VCD info: dumpfile spi_tb.vcd opened for output.
 PASS : tx=00110001 rx=00110001
 $finish called at 8690000 (1ps)
 ```
+<img width="1920" height="1024" alt="spi_waveform" src="https://github.com/user-attachments/assets/8fb38395-85e1-4eb8-9c2e-ac74fe159237" />
 
 ---
 
